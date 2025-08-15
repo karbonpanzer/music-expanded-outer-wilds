@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<MusicExpanded.ThemeDef>
+		<defName>ME_OW</defName>
+		<label>Music Expanded: Outer Wilds</label>
+		<description>Ambient, exploration, menu, credits, and Odyssey DLC custom cues from Outer Wilds integrated via Music Expanded Framework.</description>
+		<iconPath>UI/Icons/OuterWilds</iconPath>
+		<tracks>
+			<!-- Ambient / Exploration & Narrative -->
+			<li>ME_OW_001</li>
+			<li>ME_OW_002</li>
+			<li>ME_OW_003</li>
+			<li>ME_OW_004</li>
+			<li>ME_OW_005</li>
+			<li>ME_OW_006</li>
+			<li>ME_OW_007</li>
+			<li>ME_OW_008</li>
+			<li>ME_OW_009</li>
+			<li>ME_OW_010</li>
+			<li>ME_OW_011</li>
+			<li>ME_OW_013</li>
+			<li>ME_OW_014</li>
+			<li>ME_OW_015</li>
+			<li>ME_OW_016</li>
+			<li>ME_OW_017</li>
+			<li>ME_OW_018</li>
+			<li>ME_OW_019</li>
+			<li>ME_OW_020</li>
+			<li>ME_OW_021</li>
+			<li>ME_OW_022</li>
+			<li>ME_OW_023</li>
+			<li>ME_OW_024</li>
+			<li>ME_OW_026</li>
+			<li>ME_OW_027</li>
+			<li>ME_OW_028</li>
+			<li>ME_OW_029</li>
+			<li>ME_OW_030</li>
+			<li>ME_OW_031</li>
+			<li>ME_OW_032</li>
+			<li>ME_OW_033</li>
+			<li>ME_OW_034</li>
+			<li>ME_OW_035</li>
+			<li>ME_OW_036</li>
+			<li>ME_OW_037</li>
+			<li>ME_OW_038</li>
+			<li>ME_OW_039</li>
+			<li>ME_OW_040</li>
+			<li>ME_OW_041</li>
+			<li>ME_OW_042</li>
+			<li>ME_OW_043</li>
+			<li>ME_OW_044</li>
+			<li>ME_OW_045</li>
+			<li>ME_OW_046</li>
+			<li>ME_OW_047</li>
+			<li>ME_OW_048</li>
+			<li>ME_OW_049</li>
+			<li>ME_OW_050</li>
+			<li>ME_OW_051</li>
+			<li>ME_OW_052</li>
+			<li>ME_OW_053</li>
+			<li>ME_OW_054</li>
+			<li>ME_OW_055</li>
+			<li>ME_OW_056</li>
+			<li>ME_OW_057</li>
+			<li>ME_OW_058</li>
+
+			<!-- Menu / Credits -->
+			<li>ME_OW_025</li>
+			<li>ME_OW_012</li>
+
+			<!-- Odyssey DLC Custom cues -->
+			<li>ME_OW_ODY_001</li>
+			<li>ME_OW_ODY_002</li>
+		</tracks>
+	</MusicExpanded.ThemeDef>
+</Defs>

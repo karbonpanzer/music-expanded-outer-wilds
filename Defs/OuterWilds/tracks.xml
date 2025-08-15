@@ -1,0 +1,314 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<!-- Ambient / Exploration & Narrative -->
+	<MusicExpanded.TrackDef>
+		<defName>ME_OW_001</defName>
+		<label>Outer Wilds – 3 Billion Years</label>
+		<clipPath>MusicExpanded/OuterWilds/3_BILLION_YEARS</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_OW_002</defName>
+		<label>Outer Wilds – A Dream of Home</label>
+		<clipPath>MusicExpanded/OuterWilds/A_DREAM_OF_HOME</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_OW_003</defName>
+		<label>Outer Wilds – A Terrible Fate</label>
+		<clipPath>MusicExpanded/OuterWilds/A_TERRIBLE_FATE</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_OW_004</defName>
+		<label>Outer Wilds – Arrow of Time</label>
+		<clipPath>MusicExpanded/OuterWilds/ARROW_OF_TIME</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_OW_005</defName>
+		<label>Outer Wilds – Campfire Song</label>
+		<clipPath>MusicExpanded/OuterWilds/CAMPFIRE_SONG</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_OW_006</defName>
+		<label>Outer Wilds – Castaways</label>
+		<clipPath>MusicExpanded/OuterWilds/CASTAWAYS</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_OW_007</defName>
+		<label>Outer Wilds – Curiosity</label>
+		<clipPath>MusicExpanded/OuterWilds/CURIOSITY</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_OW_008</defName>
+		<label>Outer Wilds – Dark Bramble</label>
+		<clipPath>MusicExpanded/OuterWilds/DARK_BRAMBLE</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_OW_009</defName>
+		<label>Outer Wilds – Dark Passage</label>
+		<clipPath>MusicExpanded/OuterWilds/DARK_PASSAGE</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_OW_010</defName>
+		<label>Outer Wilds – Departure</label>
+		<clipPath>MusicExpanded/OuterWilds/DEPARTURE</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_OW_011</defName>
+		<label>Outer Wilds – Echoes of the Eye</label>
+		<clipPath>MusicExpanded/OuterWilds/ECHOES_OF_THE_EYE</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_OW_013</defName>
+		<label>Outer Wilds – End Times</label>
+		<clipPath>MusicExpanded/OuterWilds/END_TIMES</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_OW_014</defName>
+		<label>Outer Wilds – Eternal Halls</label>
+		<clipPath>MusicExpanded/OuterWilds/ETERNAL_HALLS</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_OW_015</defName>
+		<label>Outer Wilds – Fear and Ashes</label>
+		<clipPath>MusicExpanded/OuterWilds/FEAR_AND_ASHES</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_OW_016</defName>
+		<label>Outer Wilds – Final Voyage</label>
+		<clipPath>MusicExpanded/OuterWilds/FINAL_VOYAGE</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_OW_017</defName>
+		<label>Outer Wilds – Giant’s Deep</label>
+		<clipPath>MusicExpanded/OuterWilds/GIANT_S_DEEP</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_OW_018</defName>
+		<label>Outer Wilds – Hearth’s Shadow</label>
+		<clipPath>MusicExpanded/OuterWilds/HEARTH_S_SHADOW</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_OW_019</defName>
+		<label>Outer Wilds – Into Shadow</label>
+		<clipPath>MusicExpanded/OuterWilds/INTO_SHADOW</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_OW_020</defName>
+		<label>Outer Wilds – Into the Vault</label>
+		<clipPath>MusicExpanded/OuterWilds/INTO_THE_VAULT</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_OW_021</defName>
+		<label>Outer Wilds – Into the Wilds</label>
+		<clipPath>MusicExpanded/OuterWilds/INTO_THE_WILDS</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_OW_022</defName>
+		<label>Outer Wilds – Last Dream of Home</label>
+		<clipPath>MusicExpanded/OuterWilds/LAST_DREAM_OF_HOME</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_OW_023</defName>
+		<label>Outer Wilds – Let There Be Light</label>
+		<clipPath>MusicExpanded/OuterWilds/LET_THERE_BE_LIGHT</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_OW_024</defName>
+		<label>Outer Wilds – Lost Signal</label>
+		<clipPath>MusicExpanded/OuterWilds/LOST_SIGNAL</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_OW_026</defName>
+		<label>Outer Wilds – Minutes</label>
+		<clipPath>MusicExpanded/OuterWilds/MINUTES</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_OW_027</defName>
+		<label>Outer Wilds – Morning</label>
+		<clipPath>MusicExpanded/OuterWilds/MORNING</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_OW_028</defName>
+		<label>Outer Wilds – Nomai Ruins</label>
+		<clipPath>MusicExpanded/OuterWilds/NOMAI_RUINS</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_OW_029</defName>
+		<label>Outer Wilds – Older Than the Universe</label>
+		<clipPath>MusicExpanded/OuterWilds/OLDER_THAN_THE_UNIVERSE</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_OW_030</defName>
+		<label>Outer Wilds – Outer Wilds</label>
+		<clipPath>MusicExpanded/OuterWilds/OUTER_WILDS</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_OW_031</defName>
+		<label>Outer Wilds – Outer Wilds (Reprise)</label>
+		<clipPath>MusicExpanded/OuterWilds/OUTER_WILDS_REPRISE</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_OW_032</defName>
+		<label>Outer Wilds – Postlude</label>
+		<clipPath>MusicExpanded/OuterWilds/POSTLUDE</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_OW_033</defName>
+		<label>Outer Wilds – River’s End</label>
+		<clipPath>MusicExpanded/OuterWilds/RIVER_S_END</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_OW_034</defName>
+		<label>Outer Wilds – River’s End Times</label>
+		<clipPath>MusicExpanded/OuterWilds/RIVER_S_END_TIMES</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_OW_035</defName>
+		<label>Outer Wilds – Sealed Away</label>
+		<clipPath>MusicExpanded/OuterWilds/SEALED_AWAY</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_OW_036</defName>
+		<label>Outer Wilds – Secret Ways</label>
+		<clipPath>MusicExpanded/OuterWilds/SECRET_WAYS</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_OW_037</defName>
+		<label>Outer Wilds – Space</label>
+		<clipPath>MusicExpanded/OuterWilds/SPACE</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_OW_038</defName>
+		<label>Outer Wilds – Elegy for the Rings (Andrew Prahlow)</label>
+		<clipPath>MusicExpanded/OuterWilds/SPOTIDOWNLOADER_COM_ELEGY_FOR_THE_RINGS_ANDREW_PRAHLOW</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_OW_039</defName>
+		<label>Outer Wilds – Strange Flames</label>
+		<clipPath>MusicExpanded/OuterWilds/STRANGE_FLAMES</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_OW_040</defName>
+		<label>Outer Wilds – Test Chamber Three</label>
+		<clipPath>MusicExpanded/OuterWilds/TEST_CHAMBER_THREE</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_OW_041</defName>
+		<label>Outer Wilds – The Ancient Glade</label>
+		<clipPath>MusicExpanded/OuterWilds/THE_ANCIENT_GLADE</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_OW_042</defName>
+		<label>Outer Wilds – The Ash Twin Project</label>
+		<clipPath>MusicExpanded/OuterWilds/THE_ASH_TWIN_PROJECT</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_OW_043</defName>
+		<label>Outer Wilds – The First Seekers</label>
+		<clipPath>MusicExpanded/OuterWilds/THE_FIRST_SEEKERS</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_OW_044</defName>
+		<label>Outer Wilds – The Forbidden Archives</label>
+		<clipPath>MusicExpanded/OuterWilds/THE_FORBIDDEN_ARCHIVES</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_OW_045</defName>
+		<label>Outer Wilds – The Lost Waltz</label>
+		<clipPath>MusicExpanded/OuterWilds/THE_LOST_WALTZ</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_OW_046</defName>
+		<label>Outer Wilds – The Museum</label>
+		<clipPath>MusicExpanded/OuterWilds/THE_MUSEUM</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_OW_047</defName>
+		<label>Outer Wilds – The Nomai</label>
+		<clipPath>MusicExpanded/OuterWilds/THE_NOMAI</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_OW_048</defName>
+		<label>Outer Wilds – The Premonition</label>
+		<clipPath>MusicExpanded/OuterWilds/THE_PREMONITION</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_OW_049</defName>
+		<label>Outer Wilds – The River</label>
+		<clipPath>MusicExpanded/OuterWilds/THE_RIVER</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_OW_050</defName>
+		<label>Outer Wilds – The Search</label>
+		<clipPath>MusicExpanded/OuterWilds/THE_SEARCH</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_OW_051</defName>
+		<label>Outer Wilds – The Sound of Water</label>
+		<clipPath>MusicExpanded/OuterWilds/THE_SOUND_OF_WATER</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_OW_052</defName>
+		<label>Outer Wilds – The Spirit of Water</label>
+		<clipPath>MusicExpanded/OuterWilds/THE_SPIRIT_OF_WATER</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_OW_053</defName>
+		<label>Outer Wilds – The Sun Station</label>
+		<clipPath>MusicExpanded/OuterWilds/THE_SUN_STATION</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_OW_054</defName>
+		<label>Outer Wilds – The Uncertainty Principle</label>
+		<clipPath>MusicExpanded/OuterWilds/THE_UNCERTAINTY_PRINCIPLE</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_OW_055</defName>
+		<label>Outer Wilds – Timber Hearth</label>
+		<clipPath>MusicExpanded/OuterWilds/TIMBER_HEARTH</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_OW_056</defName>
+		<label>Outer Wilds – Travelers</label>
+		<clipPath>MusicExpanded/OuterWilds/TRAVELERS</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_OW_057</defName>
+		<label>Outer Wilds – Travelers Encore</label>
+		<clipPath>MusicExpanded/OuterWilds/TRAVELERS_ENCORE</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_OW_058</defName>
+		<label>Outer Wilds – We Have Liftoff</label>
+		<clipPath>MusicExpanded/OuterWilds/WE_HAVE_LIFTOFF</clipPath>
+	</MusicExpanded.TrackDef>
+
+	<!-- Menu / Credits -->
+	<MusicExpanded.TrackDef>
+		<defName>ME_OW_025</defName>
+		<label>Outer Wilds – Main Title</label>
+		<clipPath>MusicExpanded/OuterWilds/MAIN_TITLE</clipPath>
+		<cue>MainMenu</cue>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_OW_012</defName>
+		<label>Outer Wilds – End of the Wilds</label>
+		<clipPath>MusicExpanded/OuterWilds/END_OF_THE_WILDS</clipPath>
+		<cue>Credits</cue>
+	</MusicExpanded.TrackDef>
+
+	<!-- Odyssey DLC Custom cues -->
+	<MusicExpanded.TrackDef>
+		<defName>ME_OW_ODY_001</defName>
+		<label>Outer Wilds – We Have Liftoff</label>
+		<clipPath>MusicExpanded/OuterWilds/WE_HAVE_LIFTOFF</clipPath>
+		<cue>Custom</cue>
+		<cueData>Gravship</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_OW_ODY_002</defName>
+		<label>Outer Wilds – Departure</label>
+		<clipPath>MusicExpanded/OuterWilds/DEPARTURE</clipPath>
+		<cue>Custom</cue>
+		<cueData>PassengerShuttle</cueData>
+	</MusicExpanded.TrackDef>
+</Defs>
